@@ -1,0 +1,2 @@
+# Canonical metadata
+The source base URL controls project paths, eight canonical pages, sitemap and robots. Each object has independent title, description and Open Graph metadata; custom 404 is noindex and has no canonical. An optional known object query initializes the local reader but canonical remains that route. Keep stable object IDs and regenerate when hosting changes. Avoid actual gallery location, ownership, cultural claims, product price, availability or commercial schema.
