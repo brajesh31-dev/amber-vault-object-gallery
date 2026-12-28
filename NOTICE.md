@@ -1,0 +1,1 @@
+Fictional independent original geometric art cabinet. All artwork, text and code independently authored; no authentic artifact, actual provenance, real collection, production specification or third-party assets. No licence grant/publication.
