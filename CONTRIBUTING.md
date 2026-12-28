@@ -1,0 +1,2 @@
+# Contributing
+Add independently drawn conceptual artworks with meaningful original interpretive notes and complete layer geometry. Preserve fictional disclosures, known IDs, bounded graphic offsets and local-only state. No real object provenance, physical production/conservation directions, borrowed art, real collection/client claims or commercial service. Regenerate source and run tests; report actual browser evidence separately from synthetic checks.
